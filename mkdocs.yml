@@ -2,22 +2,24 @@ site_name: Nutria FMV Maker Documentation
 theme:
   name: material
   font:
-    text: Ubuntu
-    code: Ubuntu Mono
+    text: Source Sans 3
+    code: Source Code Pro
   palette: 
     # Dark Mode
     - scheme: slate
       toggle:
-        icon: material/weather-sunny
-        name: Dark mode
+        # icon: fontawesome/solid/sun
+        icon: material/eye
+        name: Toggle Light mode
       primary: red
       accent: deep orange
 
     # Light Mode
     - scheme: default
       toggle:
-        icon: material/weather-night
-        name: Light mode
+        # icon: fontawesome/solid/moon
+        icon: material/eye-outline
+        name: Toggle Dark mode
       primary: red
       accent: deep orange 
 extra_css:
