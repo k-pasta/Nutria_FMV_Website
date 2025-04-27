@@ -4,6 +4,8 @@ theme:
   font:
     text: Source Sans 3
     code: Source Code Pro
+  logo: assets\nutria_logo.svg
+  favicon: assets\nutria_logo.svg
   palette: 
     # Dark Mode
     - scheme: slate
@@ -24,3 +26,9 @@ theme:
       accent: deep orange 
 extra_css:
   - stylesheets/mkdocs.css
+
+markdown_extensions:
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+      
