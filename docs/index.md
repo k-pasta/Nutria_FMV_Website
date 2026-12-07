@@ -1,61 +1,65 @@
-# Welcome
-
-This is a placeholder documentation for the **Nutria FMV** project, a proof-of-concept toolchain designed to make creating interactive movies easier via a node-based interface. It is not yet a fully functional product, but a placeholder for future documentation. Eventually, this will serve as a reference for non-technical users, covering topics such as hotkeys, customization, in-depth feature guides, and more.
-
+---
+title: Nutria FMV
+hide:
+  - navigation
+  - toc
 ---
 
-!!! Note 
-    This documentation is a work in progress. Detailed guides for features, hotkeys, customization, and troubleshooting will be added soon.
+<div class="nutria-hero" markdown>
 
-## Overview
+<img src="assets/nutria_app_logo.svg" alt="" class="nutria-hero__logo">
 
-Nutria FMV consists of two core components:
+# Nutria FMV
 
-- **Nutria FMV Maker**  
-  A node-based editor for designing interactive movie experiences and exporting project files.
+**Make interactive movies: branching video stories where the viewer
+chooses what happens.** Free and open-source, for Windows and Linux.
 
-- **Nutria FMV Player**  
-  A runtime application that loads and plays back projects exported by the Maker.
+[Download](download.md){ .md-button .md-button--primary }
+[Documentation](docs/index.md){ .md-button }
 
+</div>
 
+<div class="nutria-join" markdown>
 
----
+## Voting on a story?
 
-## Nutria FMV Maker
+<form class="nutria-join__form" data-join>
+  <label for="room-code">Enter the room code shown on the screen</label>
+  <div class="nutria-join__row">
+    <input id="room-code" name="code" maxlength="4" autocomplete="off"
+           autocapitalize="characters" spellcheck="false" required>
+    <button type="submit" class="md-button md-button--primary">Join</button>
+  </div>
+  <p class="nutria-join__error" hidden>That isn't a room code: it's four letters.</p>
+</form>
 
-Nutria FMV Maker provides an intuitive canvas where you connect nodes representing scenes, choices, and media assets to build branching narratives.
+</div>
 
----
+<div class="grid cards" markdown>
 
-## Nutria FMV Player
+-   **Nutria FMV Maker**
 
-Nutria FMV Player reads the exported project files and renders the interactive movie according to your node graph logic.
+    ---
 
----
+    Connect your videos in a node graph, design the menus and answer
+    screens, and export a story, or a game of its own for Windows.
 
-## Future Documentation Roadmap
+-   **Nutria FMV Player**
 
-- **Hotkeys & Shortcuts**  
-  Fast-access keyboard commands.
+    ---
 
-- **Customization**  
-  Themes, layout tweaks, and default settings.
+    Plays the stories made with the Maker, with their menus, music,
+    subtitles and saved games.
 
-- **Features In-Depth**  
-  Node types, media handling, branching logic explanations.
+-   **Play with an audience**
 
-- **Troubleshooting & FAQs**  
-  Common issues and solutions.
+    ---
 
-- **Glossary**  
-  Key terms and concepts.
+    The audience votes on each answer from their phones: no app and no
+    account, just a room code.
 
----
+</div>
 
-## Contributing & License
-
-Both **Nutria FMV Maker** and **Nutria FMV Player** are open-source projects under the **GPLv3** license. While I greatly appreciate your interest in contributing, please note that both projects are currently in the MVP (minimum viable product) stage and still need significant polish. 
-
-[<i class="fab fa-github"></i> Nutria FMV Maker](https://github.com/k-pasta/Nutria_FMV_Maker)
-
-[<i class="fab fa-github"></i> Nutria FMV Player](https://github.com/k-pasta/Nutria_FMV_Player)
+Nutria FMV is published under the GPLv3 licence. Its source code is on
+GitHub: [Maker](https://github.com/k-pasta/Nutria_FMV_Maker) and
+[Player](https://github.com/k-pasta/Nutria_FMV_Player).

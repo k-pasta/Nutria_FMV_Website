@@ -1,59 +1,67 @@
-# Bienvenue
-
-Ceci est une documentation provisoire pour le projet **Nutria FMV**, une chaîne d’outils preuve de concept conçue pour faciliter la création de films interactifs via une interface basée sur des nœuds. Ce n’est pas encore un produit pleinement fonctionnel, mais une base pour la documentation future. À terme, cela servira de référence pour les utilisateurs non techniques, couvrant des sujets tels que les raccourcis clavier, la personnalisation, des guides de fonctionnalités détaillés, et plus encore.
-
+---
+title: Nutria FMV
+hide:
+  - navigation
+  - toc
 ---
 
-!!! avertissement
-    Cette documentation est en cours de réalisation. Des guides détaillés sur les fonctionnalités, les raccourcis clavier, la personnalisation et le dépannage seront ajoutés bientôt.
+<div class="nutria-hero" markdown>
 
-## Vue d’ensemble
+<img src="../assets/nutria_app_logo.svg" alt="" class="nutria-hero__logo">
 
-Nutria FMV se compose de deux composants principaux :
+# Nutria FMV
 
-- **Nutria FMV Maker**  
-  Un éditeur basé sur des nœuds pour concevoir des expériences de films interactifs et exporter des fichiers de projet.
+**Créez des films interactifs : des histoires en vidéo à embranchements, où
+le spectateur choisit ce qui se passe.** Libre et open source, pour Windows
+et Linux.
 
-- **Nutria FMV Player**  
-  Une application d’exécution qui charge et lit les projets exportés par le Maker.
+[Télécharger](download.md){ .md-button .md-button--primary }
+[Documentation](docs/index.md){ .md-button }
 
----
+</div>
 
-## Nutria FMV Maker
+<div class="nutria-join" markdown>
 
-Nutria FMV Maker offre une toile intuitive où vous connectez des nœuds représentant des scènes, des choix et des ressources multimédias pour construire des récits à embranchements.
+## Vous votez sur une histoire ?
 
----
+<form class="nutria-join__form" data-join>
+  <label for="room-code">Entrez le code de la salle affiché à l'écran</label>
+  <div class="nutria-join__row">
+    <input id="room-code" name="code" maxlength="4" autocomplete="off"
+           autocapitalize="characters" spellcheck="false" required>
+    <button type="submit" class="md-button md-button--primary">Rejoindre</button>
+  </div>
+  <p class="nutria-join__error" hidden>Ce n'est pas un code de salle : c'est quatre lettres.</p>
+</form>
 
-## Nutria FMV Player
+</div>
 
-Nutria FMV Player lit les fichiers de projet exportés et rend le film interactif selon la logique de votre graphe de nœuds.
+<div class="grid cards" markdown>
 
----
+-   **Nutria FMV Maker**
 
-## Feuille de route de la documentation future
+    ---
 
-- **Raccourcis clavier**  
-  Commandes clavier en accès rapide.
+    Reliez vos vidéos dans un graphe de nœuds, concevez les menus et les
+    écrans de réponses, et exportez une histoire, ou un jeu à part entière
+    pour Windows.
 
-- **Personnalisation**  
-  Thèmes, ajustements de mise en page et paramètres par défaut.
+-   **Nutria FMV Player**
 
-- **Fonctionnalités Approfondies**  
-  Types de nœuds, gestion des médias, explications de la logique de branchement.
+    ---
 
-- **Dépannage & FAQ**  
-  Problèmes courants et solutions.
+    Joue les histoires créées avec le Maker, avec leurs menus, leur musique,
+    leurs sous-titres et leurs sauvegardes.
 
-- **Glossaire**  
-  Termes et concepts clés.
+-   **Jouer avec un public**
 
----
+    ---
 
-## Contribution & Licence
+    Le public vote sur chaque réponse depuis ses téléphones : sans
+    application ni compte, juste un code de salle.
 
-Les deux projets **Nutria FMV Maker** et **Nutria FMV Player** sont des projets open-source sous licence **GPLv3**. Bien que j’apprécie grandement votre intérêt pour la contribution, veuillez noter que les deux projets sont actuellement au stade MVP (produit minimum viable) et nécessitent encore des améliorations importantes.
+</div>
 
-[<i class="fab fa-github"></i> Nutria FMV Maker](https://github.com/k-pasta/Nutria_FMV_Maker)
-
-[<i class="fab fa-github"></i> Nutria FMV Player](https://github.com/k-pasta/Nutria_FMV_Player)
+Nutria FMV est publié sous licence GPLv3. Son code source est sur GitHub :
+[Maker](https://github.com/k-pasta/Nutria_FMV_Maker) et
+[Player](https://github.com/k-pasta/Nutria_FMV_Player).
