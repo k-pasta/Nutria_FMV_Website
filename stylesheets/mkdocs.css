@@ -1,0 +1,81 @@
+.md-header__button.md-logo img {
+    height: 48px;
+    /* or try 64px, adjust as needed */
+}
+
+.md-header__button.md-logo {
+    padding: 5px 5px 0 5px;
+    /* 5px padding around, 0 bottom */
+    margin: 0px;
+}
+
+
+.md-nav__title .md-nav__button img {
+    height: 80px;
+    /* Adjust as needed */
+    display: block;
+    margin: 0 auto;
+    /* Center horizontally */
+}
+/* The front page: the logo and title, then the room-code box. */
+.nutria-hero {
+    text-align: center;
+    padding: 1.5rem 0 1rem;
+}
+
+.nutria-hero__logo {
+    width: 140px;
+    height: 140px;
+}
+
+.nutria-hero h1 {
+    margin: 0.5rem 0 0.75rem;
+    font-weight: 700;
+}
+
+.nutria-join {
+    max-width: 26rem;
+    margin: 1.5rem auto 2rem;
+    padding: 1rem 1.25rem;
+    border-radius: 0.5rem;
+    background: var(--md-code-bg-color);
+}
+
+.nutria-join h2 {
+    margin: 0 0 0.5rem;
+}
+
+.nutria-join__row {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.4rem;
+}
+
+.nutria-join__row input {
+    flex: 1;
+    min-width: 0;
+    font: inherit;
+    font-size: 1.4rem;
+    letter-spacing: 0.35em;
+    text-align: center;
+    text-transform: uppercase;
+    padding: 0.3rem;
+    border: 2px solid var(--md-default-fg-color--lighter);
+    border-radius: 0.3rem;
+    background: var(--md-default-bg-color);
+    color: var(--md-default-fg-color);
+}
+
+.nutria-join__row input:focus {
+    outline: none;
+    border-color: var(--md-accent-fg-color);
+}
+
+.nutria-join__row .md-button {
+    margin: 0;
+}
+
+.nutria-join__error {
+    color: var(--md-accent-fg-color);
+    margin: 0.4rem 0 0;
+}
