@@ -1,3 +1,8 @@
+---
+description: "Nutria FMV, Status bar: The bar at the bottom: the project file and the latest notification."
+noindex: true
+---
+
 # Status bar
 
 The bar at the bottom: the project file and the latest notification.

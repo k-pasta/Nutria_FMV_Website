@@ -1,11 +1,15 @@
+---
+description: "The Nutria FMV documentation: how to make interactive movies with the Maker, play them with the Player, and the file formats."
+---
+
 # Welcome
 
-This is a placeholder documentation for the **Nutria FMV** project, a proof-of-concept toolchain designed to make creating interactive movies easier via a node-based interface. It is not yet a fully functional product, but a placeholder for future documentation. Eventually, this will serve as a reference for non-technical users, covering topics such as hotkeys, customization, in-depth feature guides, and more.
+Nutria FMV is a free, open-source toolchain for making interactive movies: branching video stories where the viewer chooses what happens. You build the story in the **Maker**, a node editor, and play it in the **Player**, at home or in front of an audience that votes with their phones.
 
 ---
 
-!!! Note 
-    This documentation is a work in progress. Detailed guides for features, hotkeys, customization, and troubleshooting will be added soon.
+!!! note "Alpha"
+    Nutria FMV is in alpha: things change from one release to the next, and these pages are still being written.
 
 ## Overview
 

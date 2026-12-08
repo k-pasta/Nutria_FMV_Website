@@ -1,3 +1,8 @@
+---
+description: "Nutria FMV, Exporting: The ways to export a story, and what each makes."
+noindex: true
+---
+
 # Exporting
 
 The ways to export a story, and what each makes.

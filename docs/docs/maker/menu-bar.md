@@ -1,3 +1,8 @@
+---
+description: "Nutria FMV, Menu bar: The menus at the top of the window, and the window buttons."
+noindex: true
+---
+
 # Menu bar
 
 The menus at the top of the window, and the window buttons.

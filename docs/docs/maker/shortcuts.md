@@ -1,3 +1,8 @@
+---
+description: "Nutria FMV, Keyboard shortcuts: Every shortcut of the Maker."
+noindex: true
+---
+
 # Keyboard shortcuts
 
 Every shortcut of the Maker.

@@ -1,3 +1,8 @@
+---
+description: "Nutria FMV, Variables: Values the story remembers and changes as it plays."
+noindex: true
+---
+
 # Variables
 
 Values the story remembers and changes as it plays.

@@ -1,3 +1,8 @@
+---
+description: "Nutria FMV, Inspector (story graph): The right panel in the story graph: the selected media or node, previewed."
+noindex: true
+---
+
 # Inspector (story graph)
 
 The right panel in the story graph: the selected media or node, previewed.

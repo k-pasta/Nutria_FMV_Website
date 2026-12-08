@@ -1,3 +1,8 @@
+---
+description: "Nutria FMV, Inspector (screen designer): The right panel in the screen designer: the selected element, style or screen."
+noindex: true
+---
+
 # Inspector (screen designer)
 
 The right panel in the screen designer: the selected element, style or screen.

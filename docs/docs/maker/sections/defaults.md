@@ -1,3 +1,8 @@
+---
+description: "Nutria FMV, Defaults: The settings every node starts with, per color."
+noindex: true
+---
+
 # Defaults
 
 The settings every node starts with, per color.

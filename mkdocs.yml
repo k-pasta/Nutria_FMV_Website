@@ -1,9 +1,14 @@
 site_name: Nutria FMV
 site_url: https://nutria.rigascg.com/
+site_description: >-
+  Nutria FMV is a free, open-source tool for making interactive movies:
+  branching video stories, built in a node editor, where the viewer chooses
+  what happens. For Windows and Linux.
 repo_url: https://github.com/k-pasta/Nutria_FMV_Maker
 repo_name: Nutria FMV Maker
 theme:
   name: material
+  custom_dir: overrides
   font:
     text: Source Sans 3
     code: Source Code Pro

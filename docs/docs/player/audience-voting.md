@@ -1,3 +1,8 @@
+---
+description: "Nutria FMV, Audience voting: Letting an audience vote on the answers with their phones."
+noindex: true
+---
+
 # Audience voting
 
 Letting an audience vote on the answers with their phones.

@@ -1,3 +1,8 @@
+---
+description: "Nutria FMV, Design: The screen designer's lists: screens, styles and layouts."
+noindex: true
+---
+
 # Design
 
 The screen designer's lists: screens, styles and layouts.

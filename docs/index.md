@@ -1,4 +1,5 @@
 ---
+description: "Nutria FMV is a free, open-source tool for making interactive movies: branching video stories, built in a node editor, where the viewer chooses what happens."
 title: Nutria FMV
 hide:
   - navigation

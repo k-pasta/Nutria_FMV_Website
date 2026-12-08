@@ -1,3 +1,8 @@
+---
+description: "Nutria FMV, Getting started: From installing the Maker to playing your first story."
+noindex: true
+---
+
 # Getting started
 
 From installing the Maker to playing your first story.

@@ -1,3 +1,8 @@
+---
+description: "Nutria FMV, Screen designer: Designing the screens viewers see: menus, answer screens, settings, saves, subtitles and credits."
+noindex: true
+---
+
 # Screen designer
 
 Designing the screens viewers see: menus, answer screens, settings, saves, subtitles and credits.

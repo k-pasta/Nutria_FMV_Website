@@ -1,3 +1,8 @@
+---
+description: "Nutria FMV, Preferences: How the Maker looks and behaves on this computer."
+noindex: true
+---
+
 # Preferences
 
 How the Maker looks and behaves on this computer.

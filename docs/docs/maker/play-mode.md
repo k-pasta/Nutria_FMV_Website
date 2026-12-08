@@ -1,3 +1,8 @@
+---
+description: "Nutria FMV, Play mode: Playing the open project inside the Maker, unsaved changes included."
+noindex: true
+---
+
 # Play mode
 
 Playing the open project inside the Maker, unsaved changes included.

@@ -1,11 +1,15 @@
+---
+description: "La documentation de Nutria FMV : créer des films interactifs avec le Maker, les jouer avec le Player, et les formats de fichiers."
+---
+
 # Bienvenue
 
-Ceci est une documentation provisoire pour le projet **Nutria FMV**, une chaîne d’outils preuve de concept conçue pour faciliter la création de films interactifs via une interface basée sur des nœuds. Ce n’est pas encore un produit pleinement fonctionnel, mais une base pour la documentation future. À terme, cela servira de référence pour les utilisateurs non techniques, couvrant des sujets tels que les raccourcis clavier, la personnalisation, des guides de fonctionnalités détaillés, et plus encore.
+Nutria FMV est une suite d’outils libre et gratuite pour créer des films interactifs : des histoires vidéo à embranchements où le spectateur choisit ce qui arrive. On construit l’histoire dans le **Maker**, un éditeur de nœuds, et on la joue dans le **Player**, chez soi ou devant un public qui vote avec son téléphone.
 
 ---
 
-!!! avertissement
-    Cette documentation est en cours de réalisation. Des guides détaillés sur les fonctionnalités, les raccourcis clavier, la personnalisation et le dépannage seront ajoutés bientôt.
+!!! note "Alpha"
+    Nutria FMV est en version alpha : les choses changent d’une version à l’autre, et ces pages sont encore en cours d’écriture.
 
 ## Vue d’ensemble
 

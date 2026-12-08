@@ -1,0 +1,49 @@
+{#- Search engines and link previews: hreflang links to each page's other
+    languages, Open Graph and Twitter tags on every page, software data on the home pages, and noindex on pages still being
+    written (front matter "noindex: true"). -#}
+{% extends "base.html" %}
+
+{% block extrahead %}
+  {%- set description = page.meta.description if page and page.meta and page.meta.description else config.site_description -%}
+  {%- set image = config.site_url ~ "assets/social-card.png" -%}
+  {%- set title = page.title ~ " - " ~ config.site_name if page and page.title and not page.is_homepage else config.site_name -%}
+  {%- if page and page.meta and page.meta.noindex %}
+  <meta name="robots" content="noindex, follow">
+  {%- endif %}
+  {%- for alt in config.extra.alternate or [] %}
+  <link rel="alternate" hreflang="{{ alt.lang }}" href="{{ config.site_url ~ alt.link.lstrip('/') }}">
+  {%- endfor %}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:title" content="{{ title }}">
+  <meta property="og:description" content="{{ description }}">
+  <meta property="og:image" content="{{ image }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  {%- if page and page.canonical_url %}
+  <meta property="og:url" content="{{ page.canonical_url }}">
+  {%- endif %}
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ title }}">
+  <meta name="twitter:description" content="{{ description }}">
+  <meta name="twitter:image" content="{{ image }}">
+  {%- if page and page.is_homepage %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Nutria FMV",
+    "description": "{{ description }}",
+    "url": "{{ config.site_url }}",
+    "image": "{{ image }}",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Windows, Linux",
+    "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+    "isAccessibleForFree": true,
+    "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
+    "codeRepository": "https://github.com/k-pasta/Nutria_FMV_Maker",
+    "downloadUrl": "{{ config.site_url }}download/"
+  }
+  </script>
+  {%- endif %}
+{% endblock %}

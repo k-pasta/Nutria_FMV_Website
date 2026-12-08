@@ -1,3 +1,8 @@
+---
+description: "Nutria FMV, The Maker: The editor where interactive movies are made: what is where in its window."
+noindex: true
+---
+
 # The Maker
 
 The editor where interactive movies are made: what is where in its window.

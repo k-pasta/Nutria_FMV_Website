@@ -1,3 +1,8 @@
+---
+description: "Nutria FMV, Story graph: The canvas where the story is built from nodes and the lines between them."
+noindex: true
+---
+
 # Story graph
 
 The canvas where the story is built from nodes and the lines between them.

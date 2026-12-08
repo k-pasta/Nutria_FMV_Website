@@ -1,3 +1,8 @@
+---
+description: "Nutria FMV, Nodes: Every kind of node, and what it does in the story."
+noindex: true
+---
+
 # Nodes
 
 Every kind of node, and what it does in the story.

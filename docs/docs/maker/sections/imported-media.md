@@ -1,3 +1,8 @@
+---
+description: "Nutria FMV, Imported Media: Every video, sound, image, subtitle and font the project uses."
+noindex: true
+---
+
 # Imported Media
 
 Every video, sound, image, subtitle and font the project uses.
