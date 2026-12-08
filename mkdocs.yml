@@ -12,6 +12,8 @@ theme:
   features:
     # Home, Download, Documentation (and later FAQ…) as tabs along the top.
     - navigation.tabs
+    # Index pages of sections (The Maker, Screen designer…) as their own page.
+    - navigation.indexes
     - navigation.footer
   palette: 
     # Dark Mode
@@ -57,7 +59,35 @@ nav:
   - Download: download.md
   - Documentation:
       - docs/index.md
-      - Code examples: docs/code-examples.md
+      - Getting started: docs/getting-started.md
+      - The Maker:
+          - docs/maker/index.md
+          - Menu bar: docs/maker/menu-bar.md
+          - Story graph: docs/maker/story-graph.md
+          - Nodes: docs/maker/nodes.md
+          - Inspector: docs/maker/inspector.md
+          - Screen designer:
+              - docs/maker/screen-designer/index.md
+              - Inspector: docs/maker/screen-designer/inspector.md
+          - Sections:
+              - Imported Media: docs/maker/sections/imported-media.md
+              - Variables: docs/maker/sections/variables.md
+              - Music: docs/maker/sections/music.md
+              - Project: docs/maker/sections/project.md
+              - Defaults: docs/maker/sections/defaults.md
+              - Design: docs/maker/sections/design.md
+              - Preferences: docs/maker/sections/preferences.md
+          - Status bar: docs/maker/status-bar.md
+          - Play mode: docs/maker/play-mode.md
+          - Exporting: docs/maker/exporting.md
+          - Keyboard shortcuts: docs/maker/shortcuts.md
+      - The Player:
+          - docs/player/index.md
+          - Audience voting: docs/player/audience-voting.md
+      - Reference:
+          - File formats: docs/reference/file-formats.md
+          - Troubleshooting: docs/troubleshooting.md
+          - Code examples: docs/code-examples.md
 
 
 
