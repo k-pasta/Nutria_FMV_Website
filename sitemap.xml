@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <url>
         <loc>https://nutria.rigascg.com/</loc>
-        <lastmod>2026-12-07</lastmod>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/"/>
         <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/"/>
@@ -10,7 +10,7 @@
     </url>
     <url>
         <loc>https://nutria.rigascg.com/download/</loc>
-        <lastmod>2026-12-07</lastmod>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/download/"/>
         <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/download/"/>
@@ -18,7 +18,7 @@
     </url>
     <url>
         <loc>https://nutria.rigascg.com/docs/</loc>
-        <lastmod>2026-12-07</lastmod>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/"/>
         <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/"/>
@@ -26,15 +26,199 @@
     </url>
     <url>
         <loc>https://nutria.rigascg.com/docs/code-examples/</loc>
-        <lastmod>2026-12-07</lastmod>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/code-examples/"/>
         <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/code-examples/"/>
         <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/code-examples/"/>
     </url>
     <url>
+        <loc>https://nutria.rigascg.com/docs/getting-started/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/getting-started/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/getting-started/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/getting-started/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/docs/troubleshooting/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/troubleshooting/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/troubleshooting/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/troubleshooting/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/docs/maker/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/docs/maker/exporting/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/exporting/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/exporting/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/exporting/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/docs/maker/inspector/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/inspector/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/inspector/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/inspector/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/docs/maker/menu-bar/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/menu-bar/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/menu-bar/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/menu-bar/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/docs/maker/nodes/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/nodes/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/nodes/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/nodes/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/docs/maker/play-mode/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/play-mode/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/play-mode/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/play-mode/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/docs/maker/shortcuts/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/shortcuts/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/shortcuts/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/shortcuts/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/docs/maker/status-bar/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/status-bar/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/status-bar/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/status-bar/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/docs/maker/story-graph/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/story-graph/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/story-graph/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/story-graph/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/docs/maker/screen-designer/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/screen-designer/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/screen-designer/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/screen-designer/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/docs/maker/screen-designer/inspector/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/screen-designer/inspector/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/screen-designer/inspector/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/screen-designer/inspector/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/docs/maker/sections/defaults/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/sections/defaults/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/sections/defaults/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/sections/defaults/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/docs/maker/sections/design/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/sections/design/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/sections/design/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/sections/design/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/docs/maker/sections/imported-media/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/sections/imported-media/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/sections/imported-media/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/sections/imported-media/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/docs/maker/sections/music/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/sections/music/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/sections/music/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/sections/music/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/docs/maker/sections/preferences/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/sections/preferences/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/sections/preferences/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/sections/preferences/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/docs/maker/sections/project/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/sections/project/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/sections/project/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/sections/project/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/docs/maker/sections/variables/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/sections/variables/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/sections/variables/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/sections/variables/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/docs/player/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/player/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/player/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/player/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/docs/player/audience-voting/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/player/audience-voting/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/player/audience-voting/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/player/audience-voting/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/docs/reference/file-formats/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/reference/file-formats/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/reference/file-formats/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/reference/file-formats/"/>
+    </url>
+    <url>
         <loc>https://nutria.rigascg.com/fr/</loc>
-        <lastmod>2026-12-07</lastmod>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/"/>
         <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/"/>
@@ -42,7 +226,7 @@
     </url>
     <url>
         <loc>https://nutria.rigascg.com/fr/download/</loc>
-        <lastmod>2026-12-07</lastmod>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/download/"/>
         <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/download/"/>
@@ -50,7 +234,7 @@
     </url>
     <url>
         <loc>https://nutria.rigascg.com/fr/docs/</loc>
-        <lastmod>2026-12-07</lastmod>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/"/>
         <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/"/>
@@ -58,15 +242,199 @@
     </url>
     <url>
         <loc>https://nutria.rigascg.com/fr/docs/code-examples/</loc>
-        <lastmod>2026-12-07</lastmod>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/code-examples/"/>
         <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/code-examples/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/code-examples/"/>
     </url>
     <url>
+        <loc>https://nutria.rigascg.com/fr/docs/getting-started/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/getting-started/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/getting-started/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/getting-started/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/fr/docs/troubleshooting/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/troubleshooting/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/troubleshooting/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/troubleshooting/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/fr/docs/maker/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/fr/docs/maker/exporting/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/exporting/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/exporting/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/exporting/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/fr/docs/maker/inspector/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/inspector/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/inspector/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/inspector/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/fr/docs/maker/menu-bar/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/menu-bar/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/menu-bar/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/menu-bar/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/fr/docs/maker/nodes/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/nodes/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/nodes/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/nodes/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/fr/docs/maker/play-mode/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/play-mode/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/play-mode/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/play-mode/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/fr/docs/maker/shortcuts/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/shortcuts/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/shortcuts/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/shortcuts/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/fr/docs/maker/status-bar/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/status-bar/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/status-bar/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/status-bar/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/fr/docs/maker/story-graph/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/story-graph/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/story-graph/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/story-graph/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/fr/docs/maker/screen-designer/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/screen-designer/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/screen-designer/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/screen-designer/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/fr/docs/maker/screen-designer/inspector/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/screen-designer/inspector/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/screen-designer/inspector/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/screen-designer/inspector/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/fr/docs/maker/sections/defaults/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/sections/defaults/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/sections/defaults/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/sections/defaults/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/fr/docs/maker/sections/design/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/sections/design/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/sections/design/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/sections/design/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/fr/docs/maker/sections/imported-media/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/sections/imported-media/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/sections/imported-media/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/sections/imported-media/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/fr/docs/maker/sections/music/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/sections/music/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/sections/music/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/sections/music/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/fr/docs/maker/sections/preferences/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/sections/preferences/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/sections/preferences/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/sections/preferences/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/fr/docs/maker/sections/project/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/sections/project/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/sections/project/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/sections/project/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/fr/docs/maker/sections/variables/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/sections/variables/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/sections/variables/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/sections/variables/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/fr/docs/player/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/player/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/player/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/player/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/fr/docs/player/audience-voting/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/player/audience-voting/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/player/audience-voting/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/player/audience-voting/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/fr/docs/reference/file-formats/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/reference/file-formats/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/reference/file-formats/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/reference/file-formats/"/>
+    </url>
+    <url>
         <loc>https://nutria.rigascg.com/el/</loc>
-        <lastmod>2026-12-07</lastmod>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/"/>
@@ -74,7 +442,7 @@
     </url>
     <url>
         <loc>https://nutria.rigascg.com/el/download/</loc>
-        <lastmod>2026-12-07</lastmod>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/download/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/download/"/>
@@ -82,7 +450,7 @@
     </url>
     <url>
         <loc>https://nutria.rigascg.com/el/docs/</loc>
-        <lastmod>2026-12-07</lastmod>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/"/>
@@ -90,10 +458,194 @@
     </url>
     <url>
         <loc>https://nutria.rigascg.com/el/docs/code-examples/</loc>
-        <lastmod>2026-12-07</lastmod>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/code-examples/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/code-examples/"/>
         <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/code-examples/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/el/docs/getting-started/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/getting-started/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/getting-started/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/getting-started/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/el/docs/troubleshooting/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/troubleshooting/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/troubleshooting/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/troubleshooting/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/el/docs/maker/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/el/docs/maker/exporting/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/exporting/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/exporting/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/exporting/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/el/docs/maker/inspector/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/inspector/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/inspector/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/inspector/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/el/docs/maker/menu-bar/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/menu-bar/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/menu-bar/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/menu-bar/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/el/docs/maker/nodes/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/nodes/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/nodes/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/nodes/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/el/docs/maker/play-mode/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/play-mode/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/play-mode/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/play-mode/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/el/docs/maker/shortcuts/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/shortcuts/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/shortcuts/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/shortcuts/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/el/docs/maker/status-bar/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/status-bar/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/status-bar/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/status-bar/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/el/docs/maker/story-graph/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/story-graph/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/story-graph/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/story-graph/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/el/docs/maker/screen-designer/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/screen-designer/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/screen-designer/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/screen-designer/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/el/docs/maker/screen-designer/inspector/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/screen-designer/inspector/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/screen-designer/inspector/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/screen-designer/inspector/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/el/docs/maker/sections/defaults/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/sections/defaults/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/sections/defaults/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/sections/defaults/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/el/docs/maker/sections/design/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/sections/design/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/sections/design/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/sections/design/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/el/docs/maker/sections/imported-media/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/sections/imported-media/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/sections/imported-media/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/sections/imported-media/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/el/docs/maker/sections/music/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/sections/music/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/sections/music/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/sections/music/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/el/docs/maker/sections/preferences/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/sections/preferences/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/sections/preferences/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/sections/preferences/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/el/docs/maker/sections/project/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/sections/project/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/sections/project/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/sections/project/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/el/docs/maker/sections/variables/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/maker/sections/variables/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/maker/sections/variables/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/maker/sections/variables/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/el/docs/player/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/player/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/player/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/player/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/el/docs/player/audience-voting/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/player/audience-voting/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/player/audience-voting/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/player/audience-voting/"/>
+    </url>
+    <url>
+        <loc>https://nutria.rigascg.com/el/docs/reference/file-formats/</loc>
+        <lastmod>2026-12-08</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="el" href="https://nutria.rigascg.com/el/docs/reference/file-formats/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://nutria.rigascg.com/docs/reference/file-formats/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://nutria.rigascg.com/fr/docs/reference/file-formats/"/>
     </url>
 </urlset>
