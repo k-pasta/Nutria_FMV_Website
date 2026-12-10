@@ -1,41 +1,41 @@
 ---
-description: "Nutria FMV, Screen designer: Designing the screens viewers see: menus, answer screens, settings, saves, subtitles and credits."
-noindex: true
+description: "Nutria FMV Maker, the screen designer: design the screens viewers see, menus, answer screens, settings, saved games, subtitles and credits."
 ---
 
 # Screen designer
 
-Designing the screens viewers see: menus, answer screens, settings, saves, subtitles and credits.
+Where the screens viewers see are designed: the main menu, answer screens,
+the pause menu, settings, saved games, subtitles and credits. Open it with
+**Ctrl+2** or the button at the top right of the story graph; **Ctrl+1** goes
+back.
 
-!!! note "To be written"
-    This page is a placeholder: its sections are planned, their text is not written yet.
+A step-by-step guide is in [Designing your screens](../../guides/screens.md).
 
-## The screens
+![The screen designer, on an answer screen](../../../assets/screenshots/answer-designer.png)
 
-- Main menu
-- Answer screens
-- Pause menu
-- Settings and saved games
-- Subtitles
-- Credits
+## The window
+
+- On the left, the [Design](../sections/design.md) section: screens, styles,
+  layout presets (Imported Media and Preferences are there too).
+- In the middle, the **stage**: the screen as viewers see it.
+- On the right, the [inspector](inspector.md): what's selected.
 
 ## Elements
 
-- Adding from the tray
-- Moving and sizing
-- Texts and images
-- Required elements
+- **+ Text** and **+ Image** add elements of your own.
+- Click an element to select it; drag it to move it (it snaps to the middle and
+  to other elements). Its size is set in the inspector.
+- Required elements (a menu's buttons, a choice screen's answers) can't be
+  removed.
 
-## Styles
+## Styles and layouts
 
-- Built-in styles
-- Your own styles
-
-## Layouts
+Elements share [styles](../sections/design.md#styles); each screen offers
+[layout presets](../sections/design.md#layout-presets).
 
 ## Previewing answers
 
-## See also
-
-- [Inspector (screen designer)](inspector.md)
-- [Design section](../sections/design.md)
+On choice screens, the bar under the stage plays the answers as the viewer
+sees them, with more, longer answers, a question or votes, over a solid color,
+the video player's frame or the selected node's video, in the window or full
+screen.

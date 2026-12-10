@@ -64,7 +64,15 @@ nav:
   - Download: download.md
   - Documentation:
       - docs/index.md
-      - Getting started: docs/getting-started.md
+      - Quick start: docs/getting-started.md
+      - Guides:
+          - Questions and answers: docs/guides/answers.md
+          - Variables and conditions: docs/guides/variables.md
+          - Designing your screens: docs/guides/screens.md
+          - Music and subtitles: docs/guides/music-and-subtitles.md
+          - Playing with an audience: docs/player/audience-voting.md
+          - Coming from Twine: docs/guides/twine.md
+          - Exporting: docs/maker/exporting.md
       - The Maker:
           - docs/maker/index.md
           - Menu bar: docs/maker/menu-bar.md
@@ -84,15 +92,13 @@ nav:
               - Preferences: docs/maker/sections/preferences.md
           - Status bar: docs/maker/status-bar.md
           - Play mode: docs/maker/play-mode.md
-          - Exporting: docs/maker/exporting.md
           - Keyboard shortcuts: docs/maker/shortcuts.md
       - The Player:
           - docs/player/index.md
-          - Audience voting: docs/player/audience-voting.md
       - Reference:
+          - Expressions and functions: docs/reference/expressions.md
           - File formats: docs/reference/file-formats.md
           - Troubleshooting: docs/troubleshooting.md
-          - Code examples: docs/code-examples.md
 
 
 
