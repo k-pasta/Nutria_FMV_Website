@@ -48,11 +48,9 @@ chooses what happens.** Free and open-source, for Windows and Linux.
 
 <span class="nutria-feature__tag">No coding needed</span>
 
-### Videos are nodes, choices are paths
+### Make interactive movies, easily
 
-Drop your clips on the story graph and connect them. A video that ends with a
-question gets one output per answer; drag each to where it leads. Timers,
-default answers and pauses are settings, not scripts.
+Drag in your videos. Draw lines. Done. A video is a node, a choice is a line: a video that ends with a question gets one output per answer, and timers, default answers and pauses are settings, not scripts.
 
 [Quick start](docs/getting-started.md)
 
@@ -61,17 +59,15 @@ default answers and pauses are settings, not scripts.
 
 <div class="nutria-feature nutria-feature--flip" markdown>
 
-![The main menu, designed around the story's own picture](assets/screenshots/menu-designer.png)
+![The main menu, designed over a still from the film](assets/screenshots/menu-designer.png)
 
 <div markdown>
 
 <span class="nutria-feature__tag">A powerful menu editor</span>
 
-### An interface in your story's style
+### Design your own menus
 
-Design the main menu, the answers, the pause menu, settings, saved games,
-subtitles and credits: backgrounds, fonts, colors, layouts, entrances and
-effects. What you see in the designer is what viewers get.
+Menus, answer screens, fonts, timers, effects: built by hand, shown exactly so. The main menu, pause, settings, saves, subtitles and credits take your story's look, and what you see in the designer is what players get.
 
 [Designing your screens](docs/guides/screens.md)
 
@@ -86,12 +82,9 @@ effects. What you see in the designer is what viewers get.
 
 <span class="nutria-feature__tag">Depth when you want it</span>
 
-### Stories that remember
+### More than branching videos
 
-Keep score, carry an inventory, offer an answer only to those who found the
-key. Variables are changed and tested by nodes; a condition is a row
-(*coins · ≥ · 3*) or a short line above an answer (`apples ≥ 1`), with
-functions like `random` and `visited` when you need more.
+Choices that remember. Keep score, carry an inventory, offer an answer only to those who found the key: variables are a menu away, and a condition is a row (*coins · ≥ · 3*) or a short line above an answer (`apples ≥ 1`).
 
 [Variables and conditions](docs/guides/variables.md)
 
@@ -106,11 +99,9 @@ functions like `random` and `visited` when you need more.
 
 <span class="nutria-feature__tag">Twine interoperability (beta)</span>
 
-### Plan it in Twine, film it here
+### Write in Twine, film in Nutria
 
-Write and test the branches in Twine, the standard tool for interactive
-stories, then import the story (SugarCube or Harlowe): passages become video
-nodes, links become answers, variables come along.
+Write and test the branches in Twine, then bring the story in. SugarCube and Harlowe stories come in as nodes, answers and conditions.
 
 [Coming from Twine](docs/guides/twine.md)
 
@@ -121,54 +112,71 @@ nodes, links become answers, variables come along.
 
 <div class="grid cards" markdown>
 
--   **Subtitles in several languages**
+-   **Subtitles in any language**
 
     ---
 
-    Link `.srt` files to your videos, one per language; viewers pick theirs.
-    [More](docs/guides/music-and-subtitles.md#subtitles)
+    Link `.srt` files to your videos, one per language. Viewers pick
+    theirs. [More](docs/guides/music-and-subtitles.md#subtitles)
 
--   **Music that carries on**
+-   **Music that flows**
 
     ---
 
-    Background music goes on from video to video, crossfades to the next
+    Background music carries from scene to scene, crossfades to the next
     track, fades out when you say.
     [More](docs/guides/music-and-subtitles.md)
 
--   **Play with an audience**
+-   **Press F5, watch it**
 
     ---
 
-    The room votes on each answer from their phones: no app, no account, just
-    a room code. [More](docs/player/audience-voting.md)
+    Play the story right in the editor, from the start or from any node,
+    with the variables showing. [More](docs/maker/play-mode.md)
 
--   **Try it as you go**
-
-    ---
-
-    F5 plays the story inside the editor, from the start or from any node,
-    with the variables shown as they change. [More](docs/maker/play-mode.md)
-
--   **Share it your way**
+-   **Share it**
 
     ---
 
-    One file for Nutria FMV Player, or a game of its own for Windows, with
-    your story's name and icon. [More](docs/maker/exporting.md)
+    A standalone Windows game with its own name and icon, a single
+    `.fmvpack`, or a `.fmv` for the Player. More formats coming.
+    [More](docs/maker/exporting.md)
 
--   **Free software**
+-   **Play with friends (beta)**
 
     ---
 
-    GPLv3, made of free software only: no account, no subscription, nothing
-    sent anywhere unless you open a voting room.
+    Open a room, and everyone votes from their phone. No app, no account,
+    no setup. [More](docs/player/audience-voting.md)
+
+-   **Cross-platform**
+
+    ---
+
+    Windows and Linux today, Android next. On the commute, in the
+    classroom.
+
+-   **Free as in freedom**
+
+    ---
+
+    Maker, Player, website and voting server: all GPLv3, nothing
+    proprietary, no tracking. Nothing leaves your computer unless you open
+    a room.
+
+-   **Just want to play?**
+
+    ---
+
+    Get Nutria FMV Player, and open any story made with the Maker.
+    [Download](download.md)
 
 </div>
 
 Nutria FMV is published under the GPLv3 licence. Its source code is on
-GitHub: [Maker](https://github.com/k-pasta/Nutria_FMV_Maker) and
-[Player](https://github.com/k-pasta/Nutria_FMV_Player).
+GitHub: [Maker](https://github.com/k-pasta/Nutria_FMV_Maker) (with the voting server),
+[Player](https://github.com/k-pasta/Nutria_FMV_Player) and
+[website](https://github.com/k-pasta/Nutria_FMV_Website).
 
 <small>Footage in the screenshots: [Big Buck Bunny](https://peach.blender.org/)
 © Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).</small>

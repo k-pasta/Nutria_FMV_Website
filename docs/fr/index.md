@@ -49,9 +49,9 @@ et Linux.
 
 <span class="nutria-feature__tag">Sans programmer</span>
 
-### Les vidéos sont des nœuds, les choix des chemins
+### Des films interactifs, facilement
 
-Déposez vos clips sur le graphe de l'histoire et reliez-les. Une vidéo qui se termine par une question a une sortie par réponse : tirez chacune vers sa suite. Minuteurs, réponses par défaut et pauses sont des réglages, pas des scripts.
+Déposez vos vidéos. Tracez des lignes. C'est prêt. Une vidéo est un nœud, un choix une ligne : une vidéo qui finit par une question a une sortie par réponse, et minuteurs, réponses par défaut et pauses sont des réglages, pas des scripts.
 
 [Démarrage rapide](docs/getting-started.md)
 
@@ -60,15 +60,15 @@ Déposez vos clips sur le graphe de l'histoire et reliez-les. Une vidéo qui se 
 
 <div class="nutria-feature nutria-feature--flip" markdown>
 
-![Le menu principal, conçu autour de l'image de l'histoire](../assets/screenshots/menu-designer.png)
+![Le menu principal, conçu sur une image du film](../assets/screenshots/menu-designer.png)
 
 <div markdown>
 
 <span class="nutria-feature__tag">Un éditeur de menus puissant</span>
 
-### Une interface au style de votre histoire
+### Concevez vos propres menus
 
-Concevez le menu principal, les réponses, le menu de pause, les réglages, les sauvegardes, les sous-titres et le générique : fonds, polices, couleurs, dispositions, entrées et effets. Ce que vous voyez dans l'éditeur, le public le voit.
+Menus, écrans de réponses, polices, minuteurs, effets : faits à la main, montrés tels quels. Menu principal, pause, réglages, sauvegardes, sous-titres et générique prennent le style de votre histoire, et ce que vous voyez dans l'éditeur, le public le voit.
 
 [Concevoir vos écrans](docs/guides/screens.md)
 
@@ -83,9 +83,9 @@ Concevez le menu principal, les réponses, le menu de pause, les réglages, les 
 
 <span class="nutria-feature__tag">De la profondeur quand il en faut</span>
 
-### Des histoires qui se souviennent
+### Plus que des vidéos à embranchements
 
-Comptez les points, portez un inventaire, ne proposez une réponse qu'à ceux qui ont trouvé la clé. Les variables sont changées et testées par des nœuds ; une condition est une ligne (*pièces · ≥ · 3*) ou une courte formule au-dessus d'une réponse (`pommes ≥ 1`), avec des fonctions comme `random` et `visited` quand il vous en faut plus.
+Des choix qui se souviennent. Comptez les points, portez un inventaire, ne proposez une réponse qu'à ceux qui ont trouvé la clé : les variables sont à un menu près, et une condition est une ligne (*pièces · ≥ · 3*) ou une courte formule au-dessus d'une réponse (`pommes ≥ 1`).
 
 [Variables et conditions](docs/guides/variables.md)
 
@@ -100,9 +100,9 @@ Comptez les points, portez un inventaire, ne proposez une réponse qu'à ceux qu
 
 <span class="nutria-feature__tag">Compatible avec Twine (bêta)</span>
 
-### Préparez-la dans Twine, filmez-la ici
+### Écrivez dans Twine, filmez dans Nutria
 
-Écrivez et testez les embranchements dans Twine, l'outil de référence des histoires interactives, puis importez l'histoire (SugarCube ou Harlowe) : les passages deviennent des nœuds vidéo, les liens des réponses, et les variables suivent.
+Écrivez et testez les embranchements dans Twine, puis importez l'histoire. Les histoires SugarCube et Harlowe arrivent en nœuds, réponses et conditions.
 
 [Venir de Twine](docs/guides/twine.md)
 
@@ -113,48 +113,74 @@ Comptez les points, portez un inventaire, ne proposez une réponse qu'à ceux qu
 
 <div class="grid cards" markdown>
 
--   **Sous-titres en plusieurs langues**
+-   **Des sous-titres dans toutes les langues**
 
     ---
 
-    Liez des fichiers `.srt` à vos vidéos, un par langue ; le public choisit la sienne.
+    Liez des fichiers `.srt` à vos vidéos, un par langue. Le public
+    choisit la sienne. [En savoir
+    plus](docs/guides/music-and-subtitles.md#subtitles)
 
--   **Une musique qui continue**
-
-    ---
-
-    La musique de fond passe d'une vidéo à l'autre, s'enchaîne en fondu avec la suivante, s'éteint quand vous le décidez.
-
--   **Jouer avec un public**
+-   **Une musique qui coule**
 
     ---
 
-    La salle vote sur chaque réponse depuis ses téléphones : sans application ni compte, juste un code de salle.
+    La musique de fond passe d'une scène à l'autre, s'enchaîne en fondu
+    avec la suivante, s'éteint quand vous le décidez. [En savoir
+    plus](docs/guides/music-and-subtitles.md)
 
--   **Essayez au fur et à mesure**
-
-    ---
-
-    F5 joue l'histoire dans l'éditeur, depuis le début ou depuis n'importe quel nœud, en montrant les variables.
-
--   **Partagez-la comme vous voulez**
+-   **F5, et ça joue**
 
     ---
 
-    Un fichier pour Nutria FMV Player, ou un jeu à part entière pour Windows, avec le nom et l'icône de votre histoire.
+    L'histoire se joue dans l'éditeur, depuis le début ou depuis n'importe
+    quel nœud, variables à l'écran. [En savoir
+    plus](docs/maker/play-mode.md)
 
--   **Logiciel libre**
+-   **Partagez-la**
 
     ---
 
-    GPLv3, fait uniquement de logiciels libres : sans compte, sans abonnement, rien n'est envoyé nulle part sauf si vous ouvrez une salle de vote.
+    Un jeu Windows autonome avec son nom et son icône, un seul `.fmvpack`,
+    ou un `.fmv` pour le Player. D'autres formats arrivent. [En savoir
+    plus](docs/maker/exporting.md)
+
+-   **Jouez entre amis (bêta)**
+
+    ---
+
+    Ouvrez une salle, et chacun vote depuis son téléphone. Sans
+    application, sans compte, sans installation. [En savoir
+    plus](docs/player/audience-voting.md)
+
+-   **Multiplateforme**
+
+    ---
+
+    Windows et Linux aujourd'hui, Android ensuite. Dans les transports, en
+    classe.
+
+-   **Libre comme la liberté**
+
+    ---
+
+    Maker, Player, site et serveur de vote : tout en GPLv3, rien de
+    propriétaire, aucun pistage. Rien ne quitte votre ordinateur sauf si
+    vous ouvrez une salle.
+
+-   **Envie de jouer, simplement ?**
+
+    ---
+
+    Prenez Nutria FMV Player, et ouvrez n'importe quelle histoire faite
+    avec le Maker. [Télécharger](download.md)
 
 </div>
 
-
 Nutria FMV est publié sous licence GPLv3. Son code source est sur GitHub :
-[Maker](https://github.com/k-pasta/Nutria_FMV_Maker) et
-[Player](https://github.com/k-pasta/Nutria_FMV_Player).
+[Maker](https://github.com/k-pasta/Nutria_FMV_Maker) (avec le serveur de vote),
+[Player](https://github.com/k-pasta/Nutria_FMV_Player) et
+[site](https://github.com/k-pasta/Nutria_FMV_Website).
 
 <small>Images des captures : [Big Buck Bunny](https://peach.blender.org/)
 © Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.fr).</small>
