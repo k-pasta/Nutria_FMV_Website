@@ -80,7 +80,7 @@ effects. What you see in the designer is what viewers get.
 
 <div class="nutria-feature" markdown>
 
-![Variables, an answer's condition and a Compare node](assets/screenshots/conditions.png)
+![An answer offered only once the viewer has picked an apple](assets/screenshots/conditions.png)
 
 <div markdown>
 
@@ -89,9 +89,9 @@ effects. What you see in the designer is what viewers get.
 ### Stories that remember
 
 Keep score, carry an inventory, offer an answer only to those who found the
-key. Variables are changed and tested by nodes, and conditions are rows you
-pick from lists: *coins · ≥ · 3*. Write them as text, with functions like
-`random` and `visited`, when you need more.
+key. Variables are changed and tested by nodes; a condition is a row
+(*coins · ≥ · 3*) or a short line above an answer (`apples ≥ 1`), with
+functions like `random` and `visited` when you need more.
 
 [Variables and conditions](docs/guides/variables.md)
 
@@ -169,3 +169,6 @@ nodes, links become answers, variables come along.
 Nutria FMV is published under the GPLv3 licence. Its source code is on
 GitHub: [Maker](https://github.com/k-pasta/Nutria_FMV_Maker) and
 [Player](https://github.com/k-pasta/Nutria_FMV_Player).
+
+<small>Footage in the screenshots: [Big Buck Bunny](https://peach.blender.org/)
+© Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).</small>

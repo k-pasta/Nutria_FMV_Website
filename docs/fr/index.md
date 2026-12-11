@@ -77,7 +77,7 @@ Concevez le menu principal, les réponses, le menu de pause, les réglages, les 
 
 <div class="nutria-feature" markdown>
 
-![Des variables, la condition d'une réponse et un nœud Comparer](../assets/screenshots/conditions.png)
+![Une réponse proposée seulement une fois la pomme cueillie](../assets/screenshots/conditions.png)
 
 <div markdown>
 
@@ -85,7 +85,7 @@ Concevez le menu principal, les réponses, le menu de pause, les réglages, les 
 
 ### Des histoires qui se souviennent
 
-Comptez les points, portez un inventaire, ne proposez une réponse qu'à ceux qui ont trouvé la clé. Les variables sont changées et testées par des nœuds, et les conditions sont des lignes à choisir dans des listes : *pièces · ≥ · 3*. Écrivez-les en texte, avec des fonctions comme `random` et `visited`, quand il vous en faut plus.
+Comptez les points, portez un inventaire, ne proposez une réponse qu'à ceux qui ont trouvé la clé. Les variables sont changées et testées par des nœuds ; une condition est une ligne (*pièces · ≥ · 3*) ou une courte formule au-dessus d'une réponse (`pommes ≥ 1`), avec des fonctions comme `random` et `visited` quand il vous en faut plus.
 
 [Variables et conditions](docs/guides/variables.md)
 
@@ -155,3 +155,6 @@ Comptez les points, portez un inventaire, ne proposez une réponse qu'à ceux qu
 Nutria FMV est publié sous licence GPLv3. Son code source est sur GitHub :
 [Maker](https://github.com/k-pasta/Nutria_FMV_Maker) et
 [Player](https://github.com/k-pasta/Nutria_FMV_Player).
+
+<small>Images des captures : [Big Buck Bunny](https://peach.blender.org/)
+© Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.fr).</small>

@@ -28,7 +28,7 @@ the next. The story starts at the **origin node**.
 
 ## Adding nodes
 
-- **Right-click** empty space: **Simple Video**, **Branching Video**, **Math**,
+- **Right-click** empty space: **Simple Video**, **Branching Video**, **Edit Variable**,
   **Compare**, **Comment**.
 - **Drag a video** from Imported Media onto empty space: a video node with
   that video. [Preferences](sections/preferences.md) say whether new video

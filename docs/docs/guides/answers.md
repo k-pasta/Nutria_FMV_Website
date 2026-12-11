@@ -48,11 +48,12 @@ An answer can have a **condition**: it's offered only while the condition
 holds.
 
 1. Right-click the answer and pick **Make Answer Conditional**.
-2. A card appears left of the node, and its editor opens: pick a variable, a
-   sign and a value (`coins` · `≥` · `3`), add rows with **+**, and choose
-   whether **All Must Hold** or **One Is Enough**.
-3. Click the card again to change it, or **Remove Condition** from the
-   answer's right-click menu.
+2. A field appears above the answer, in the node. Type the condition as an
+   [expression](../reference/expressions.md): `coins >= 3`,
+   `has_key and not door_open`. The list offers variables and functions as
+   you type; Enter ends the editing.
+3. To take the condition away, empty the field, or pick **Remove Condition**
+   from the answer's right-click menu.
 
 `visited("Cave")` offers an answer only to viewers who went through the
 node named *Cave*. See [Variables and conditions](variables.md) and

@@ -39,7 +39,8 @@ Single keys (T, N, F, Space…) don't fire while you type in a field.
 | --- | --- |
 | ↑ ↓ | Pick in the completion list |
 | Tab, Enter | Put the picked word in |
-| Escape | Close the list (or the condition editor) |
+| Enter | End the editing (when the list isn't open) |
+| Escape | Close the list |
 
 ## Views
 

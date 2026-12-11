@@ -13,11 +13,12 @@ Click **+** to add a variable. Names start with a letter and use letters,
 numbers, `-` and `_`; they must be unique, and can't be a word expressions use
 (`and`, `or`, `is`, `not`…).
 
-Math nodes follow a renamed variable. Conditions, values and texts that write
-its name (`coins > 3`, `$coins`) don't yet: change them too. Conditions that
-name a variable that doesn't exist turn red.
+Renaming a variable renames it everywhere it's used: nodes, conditions,
+values and texts (`coins > 3`, `$coins`). Conditions that name a variable
+that doesn't exist turn red.
 
-The trash button deletes one; Math and Compare nodes that used it turn red.
+The trash button deletes one; Edit Variable and Compare nodes that used it
+turn red.
 
 ## Types and starting values
 

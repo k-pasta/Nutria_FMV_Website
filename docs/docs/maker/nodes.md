@@ -1,5 +1,5 @@
 ---
-description: "Nutria FMV Maker, nodes: the origin, simple and branched video nodes, Math and Compare nodes, and comments: what each does in the story."
+description: "Nutria FMV Maker, nodes: the origin, simple and branched video nodes, Edit Variable and Compare nodes, and comments: what each does in the story."
 ---
 
 # Nodes
@@ -39,19 +39,20 @@ Each starts from the [defaults](sections/defaults.md) of the node's color; a
 setting changed here is highlighted, and its right-click menu lists every
 value and resets it. The node's color is picked at the bottom.
 
-## Math
+## Edit Variable
 
-Changes a variable as the story goes through it, then goes on at once. Pick
-the variable, the operation and the value. See
+Changes a variable as the story goes through it, then goes on at once. Type
+the variable, pick the operation and write the value (an expression). See
 [Variables and conditions](../guides/variables.md).
 
 ## Compare
 
-Sends the story to **True** or **False** depending on a condition: rows of
-*variable · sign · value*, or text (**Edit as Text** in its settings). See
+Sends the story to **True** or **False** depending on a condition. Its
+**Simple** tab has rows of *variable · sign · value*; its **Script** tab one
+expression. Each tab keeps its own content, and the tab showing counts. See
 [Variables and conditions](../guides/variables.md#3-test-them-compare-nodes).
 
-Math and Compare nodes that can't run turn red and say why.
+Edit Variable and Compare nodes that can't run turn red and say why.
 
 ## Comment
 

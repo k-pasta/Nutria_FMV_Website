@@ -1,17 +1,30 @@
 ---
-description: "Nutria FMV expressions: the signs, words and math functions (round, floor, ceil, abs, min, max, random, either, count, visited, visits) conditions and Math nodes understand, including Twine's ways of writing them."
+description: "Nutria FMV expressions: the signs, words and math functions (round, floor, ceil, abs, min, max, random, either, count, visited, visits) conditions and Edit Variable nodes understand, including Twine's ways of writing them."
 ---
 
 # Expressions and functions
 
 An expression is a small formula: `coins ≥ 3 and has_key`, `round(score / 3)`.
-You write one when a [Compare node or an answer's condition](../guides/variables.md)
-is edited as text, and in the value of a Math node. Most of the time the rows
-write them for you.
+You write one in an [answer's condition](../guides/answers.md#answers-offered-only-sometimes),
+in a Compare node's **Script** tab, and in the value of an Edit Variable
+node. A Compare node's **Simple** tab writes one for you from its rows.
 
-While you type, the field colors the parts (variables yellow, signs green),
-underlines mistakes and lists what can complete the word under the cursor:
-**↑ ↓** pick, **Tab** or **Enter** put it in, **Escape** closes the list.
+While you type, the field colors the parts, underlines mistakes and lists
+what can complete the word under the cursor: **↑ ↓** pick, **Tab** or
+**Enter** put it in, **Escape** closes the list. Long expressions wrap onto
+more lines; **Enter** ends the editing.
+
+| Color | Part |
+| --- | --- |
+| yellow | variables |
+| green | signs and words (`and`, `contains`, `≥`) |
+| purple | numbers, true and false |
+| orange | texts in quotes |
+| teal | functions |
+
+A text or list value of an Edit Variable node that isn't in quotes and
+doesn't start with a function is plain text, not an expression: it's drawn
+in the normal text color, with only `$name` colored.
 
 ## Values
 

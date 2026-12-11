@@ -37,9 +37,9 @@ Both story formats Twine offers by default are read: **SugarCube** and
 | Its text | A comment attached above the node (it's your script) |
 | Two or more links, or a link inside an `if` | A branched node: each link an answer, the `if` its [condition](answers.md#answers-offered-only-sometimes) |
 | One link | A simple video node leading there |
-| `<<set>>`, `(set:)`, `(put:)` | Math nodes in front of the passage |
-| A link that sets something: `[[Take it\|Hall][$key to true]]`, `<<link>>…<<set>>`, `(link:)[(set:)(go-to:)]` | Math nodes between the answer and where it leads |
-| `<<goto>>`, `(go-to:)` | A connection. Inside `if`s: Compare nodes in front of the passage |
+| `<<set>>`, `(set:)`, `(put:)` | Edit Variable nodes in front of the passage |
+| A link that sets something: `[[Take it\|Hall][$key to true]]`, `<<link>>…<<set>>`, `(link:)[(set:)(go-to:)]` | Edit Variable nodes between the answer and where it leads |
+| `<<goto>>`, `(go-to:)` | A connection. Inside `if`s: Compare nodes in front of the passage (Simple when the condition reads as rows, Script otherwise) |
 | `StoryInit` (SugarCube), passages tagged `startup` (Harlowe) | The variables' starting values |
 | The start passage | Connected from the origin node |
 
@@ -61,7 +61,7 @@ which also take Twine's ways of writing (`$name`, `is`, `gte`, `≥`, `%`):
 | `random(1, 6)`, `either(…)` | `(random: 1, 6)`, `(either: …)` | `random(1, 6)`, `either(…)` |
 | `visited("Cave")` | `(visited: "Cave")`, `(history:) contains "Cave"` | `visited("Cave")` |
 | `visited("Cave") > 2` | | `visits("Cave") > 2` |
-| `$x to $x + 1` | `(set: $x to it + 1)` | a Math node: Add 1 |
+| `$x to $x + 1` | `(set: $x to it + 1)` | an Edit Variable node: Add 1 |
 
 Temporary variables (`_x`) become ordinary ones named `temp_x`. A variable
 named like a word expressions use (`is`, `and`…) gets a `_` after its name.
@@ -73,7 +73,7 @@ Listed under **Not imported** in the node's comment:
 - other macros (`<<audio>>`, `(print:)`, `(display:)`, `<<include>>`…),
   JavaScript and CSS;
 - links to passages that don't exist;
-- changes made only inside an `if` (the Math node would run either way).
+- changes made only inside an `if` (the Edit Variable node would run either way).
 
 Text formatting, timed and hover text have no equivalent: a video replaces
 them. Special passages (`StoryCaption`, `PassageHeader`, widgets, scripts,
