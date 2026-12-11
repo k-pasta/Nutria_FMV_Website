@@ -79,3 +79,55 @@
     color: var(--md-accent-fg-color);
     margin: 0.4rem 0 0;
 }
+
+/* Home page: what the tools can do, a picture beside each feature. */
+.nutria-showcase > h2 {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.nutria-feature {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 2rem;
+  align-items: center;
+  margin: 2.5rem 0;
+}
+
+.nutria-feature--flip {
+  grid-template-columns: 2fr 3fr;
+}
+
+.nutria-feature--flip > :first-child {
+  order: 2;
+}
+
+.nutria-feature img {
+  display: block;
+  width: 100%;
+  border-radius: 0.4rem;
+  box-shadow: 0 0.4rem 1.6rem rgba(0, 0, 0, 0.35);
+}
+
+.nutria-feature h3 {
+  margin-top: 0;
+}
+
+.nutria-feature__tag {
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--md-accent-fg-color);
+}
+
+@media screen and (max-width: 60em) {
+  .nutria-feature,
+  .nutria-feature--flip {
+    grid-template-columns: 1fr;
+  }
+
+  .nutria-feature--flip > :first-child {
+    order: 0;
+  }
+}
